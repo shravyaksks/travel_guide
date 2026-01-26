@@ -4,13 +4,21 @@ A static website showcasing the beauty of **Sirsi, Karnataka** with pages dedica
 
 ## 📂 Project Structure
 travel_guide/
+
 │── home.html         # Main landing page 
+
 │── temple.html        # Temples page
+
 │── cave.html          # Caves page
+
 │── falls.html         # Waterfalls page
+
 │── trophic.html       # Tropics page
+
 │── homestyle.css      # Stylesheet
+
 │── images/           # Supporting images (PNG files)
+
 
 
 ## 🚀 Deployment
